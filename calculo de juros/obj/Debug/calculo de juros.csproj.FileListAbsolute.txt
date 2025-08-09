@@ -1,0 +1,8 @@
+C:\Users\Larissa\Desktop\LUIZ\calculo de juros\calculo de juros\bin\Debug\calculo de juros.exe.config
+C:\Users\Larissa\Desktop\LUIZ\calculo de juros\calculo de juros\bin\Debug\calculo de juros.exe
+C:\Users\Larissa\Desktop\LUIZ\calculo de juros\calculo de juros\bin\Debug\calculo de juros.pdb
+C:\Users\Larissa\Desktop\LUIZ\calculo de juros\calculo de juros\obj\Debug\calculo de juros.csproj.AssemblyReference.cache
+C:\Users\Larissa\Desktop\LUIZ\calculo de juros\calculo de juros\obj\Debug\calculo de juros.csproj.SuggestedBindingRedirects.cache
+C:\Users\Larissa\Desktop\LUIZ\calculo de juros\calculo de juros\obj\Debug\calculo de juros.csproj.CoreCompileInputs.cache
+C:\Users\Larissa\Desktop\LUIZ\calculo de juros\calculo de juros\obj\Debug\calculo de juros.exe
+C:\Users\Larissa\Desktop\LUIZ\calculo de juros\calculo de juros\obj\Debug\calculo de juros.pdb
